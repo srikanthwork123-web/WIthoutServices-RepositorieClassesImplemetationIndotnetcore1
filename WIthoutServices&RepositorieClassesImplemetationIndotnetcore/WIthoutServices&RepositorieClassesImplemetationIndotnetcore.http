@@ -1,0 +1,6 @@
+@WIthoutServices_RepositorieClassesImplemetationIndotnetcore_HostAddress = http://localhost:5194
+
+GET {{WIthoutServices_RepositorieClassesImplemetationIndotnetcore_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
